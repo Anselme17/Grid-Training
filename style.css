@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  grid-template-rows: 1fr 4fr;
+  grid-template-areas:
+    "sidebar header"
+    "sidebar main";
+}
+
+/*CSS du header*/
+
+.header {
+    background-color: white;
+    grid-area: header;
+    display: grid; 
+    grid-template-columns: 2fr 1fr;
+}
+
+.search {
+    grid-column: 1 / 2;
+    place-items: center;
+    display: grid;
+    grid-template-rows: 1fr 2fr;
+}
+
+#searchbar {
+    font-size: 28px;
+    border-radius: 8px;
+}
+
+#profile {
+    font-size: 18px;
+}
+
+.options {
+    grid-column: 2 / 3;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+}
+
+.menu ul {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  list-style: none;
+  padding: 8px 0;
+  margin: 0 6px;
+}
+
+.menu li a {
+  background-color: steelblue; 
+  color: white;
+  padding: 5px 15px;         
+  border-radius: 8px;        
+  text-decoration: none;      
+}
+
+
+/*CSS de la sidebar*/
+
+.sidebar {
+    background-color: rgb(79, 141, 221);
+    grid-area: sidebar; 
+    place-items: left;
+    padding-left: 16px;
+    display: grid;
+    grid-template-rows: 1fr 3fr 4fr;
+}
+
+.sidebar-title {
+    font-size: 40px;
+    color: white;
+    grid-row: 1 / 2;
+}
+
+.sidebar-categories {
+    grid-row: 2 / 3;
+}
+
+.sidebar-categories ul {
+    font-size: 18px;
+    color: white;
+    display: grid;
+    grid-template-rows: repeat(6, 32px)
+}
+
+.sidebar-settings {
+    grid-row: 3 / 4;
+}
+
+.sidebar-settings ul {
+    font-size: 18px;
+    color: white;
+    display: grid;
+    grid-template-rows: repeat(3, 32px) 
+}
+
+
+
+/*CSS du content*/
+
+.main-content { 
+    background-color: rgb(186, 203, 216);
+    grid-area: main;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    padding: 24px 18px 58px 18px;
+}
+
+.left-content {
+    grid-column: 1 / 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 16px 
+}
+
+.project-layout {
+    border-radius: 12px;
+    background-color: azure;
+    padding: 12px;
+}
+
+h1 {
+    font-size: 16px;
+    padding-bottom: 20px;
+}
+
+h2 {
+    font-size: 18px;
+    font-weight: bolder;
+    padding: 6px
+}
